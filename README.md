@@ -1,107 +1,82 @@
-![MasterHead](https://cdn-ilajckf.nitrocdn.com/utLabjbGVjpaYDQkazoKnooguTzYeQRR/assets/images/optimized/rev-8cff12c/tamediacdn.techaheadcorp.com/wp-content/uploads/2021/01/16052634/11trendsblog-1.gif)
-<h1 align="center">Hi 👋, I'm Adil Kutait</h1>
-<h3 align="center">
-I'm a 25-year-old Software Engineer with 3 years of experience in building mobile apps using Flutter. I am passionate about developing innovative and efficient solutions. Welcome to my GitHub profile, where you can explore my projects and collaborations. Let's create something amazing together!</h3>
-<!--<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">-->
+<h1 align="center">Adil Kutait</h1>
+<h3 align="center">Flutter Developer · Mobile App Lead</h3>
 
-- 🔭 I’m currently working on [E-Solutions Group](https://e-solutionsgroup.org/)
-
-- 🌱 I’m currently learning **React, Node JS**
-
-- 💬 Ask me about **Flutter, Dart**
-
-- 📫 How to reach me **adelkutait8@gmail.com**
-## Examples of work
-<h3 align="left">1. YOLO</h3>
 <p align="center">
-  <img width="400" src="https://github.com/Adel967/Adel967/blob/main/yolo_clinic.jpg" />
-  <img width="400" src="https://github.com/Adel967/Adel967/blob/main/yolo1.png" />
+5+ years building and shipping cross-platform iOS and Android apps in e-commerce, education, healthcare, and AR.<br>
+Clean Architecture · BLoC/Cubit · REST APIs · Arabic/English localization
 </p>
-<h4 align="left">Company Link</h4>
-<a href="https://yolo.clinic/" target="blank">https://yolo.clinic/</a>
-<h4 align="left">Description</h4>
+
+<p align="center">
+  <a href="https://linkedin.com/in/adil-kutait"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:adelkutait8@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://stackoverflow.com/users/17176928"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+  <a href="https://www.youtube.com/c/@hotreload_"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+</p>
+
+---
+
+## About me
+
+- 💼 Mid-Level Flutter Developer at [E-Solutions Group](https://e-solutionsgroup.org/) (since Mar 2025)
+- 📱 Led mobile development of **BlueBuySale**, **Velvet**, and **Tsafi**, and led the redesign and upgrade of **IZIF**
+- 🎓 Programming instructor at Jeel Arabia Academy and founder of **AlphaCode**, a programming academy for children and youth
+- 📣 I also launch and manage paid ad campaigns on Meta (Facebook and Instagram Ads)
+- 💬 Ask me about **Flutter, Dart, state management, and Clean Architecture**
+- 📫 Reach me at **adelkutait8@gmail.com**
+
+## Tech stack
+
 <p>
-  YOLO Clinic is a healthcare app that connects patients with specialists, allowing them to book consultations, manage appointments, and access medical services efficiently. Built using Flutter and Clean Architecture, it ensures a seamless user experience with structured code for scalability and maintainability.
-</p>
-<h4 align="left">Technologies</h4>
-<p>
-  Flutter, Azure and git.
-</p>
-<h4 align="left">Google Play Link</h4>
-<a href="https://play.google.com/store/apps/details?id=com.lila.lila&pcampaignid=web_share" target="blank">https://play.google.com/store/apps/details?id=com.lila.lila&pcampaignid=web_share</a>
-<h4 align="left">App Store Link</h4>
-<a href="https://apps.apple.com/us/app/yolo-clinic-app/id6443390787?platform=iphone" target="blank">https://apps.apple.com/us/app/yolo-clinic-app/id6443390787?platform=iphone</a>
-
-<h3 align="left">2. Augmented Reality App</h3>
-<img  width="400" src="https://github.com/Adel967/Adel967/blob/main/ar_app.png"/>
-<h4 align="left">Description</h4>
-<p>
-  The Augmented Reality (AR) app enhances user experiences by integrating AR technology to overlay digital content onto the real world. Developed using Flutter, it provides interactive and immersive features, making it useful for various applications such as education, entertainment, or retail.
-</p>
-<h4 align="left">Technologies</h4>
-<p>
-  Flutter, AR and Firebase
-</p>
-<h4 align="left">Demo Link</h4>
-<a href="https://youtu.be/sPBu-N6bN_8?si=Rc8q2ecaLbNSLXFS" target="blank">https://youtu.be/sPBu-N6bN_8?si=Rc8q2ecaLbNSLXFS</a>
-
-
-<h3 align="left">3. Careflix</h3>
-<img  width="400" src="https://github.com/Adel967/Adel967/blob/main/careflix.png"/>
-<h4 align="left">Description</h4>
-<p>
-  CareFlix is a versatile app designed to provide a safe and enjoyable viewing experience for families. It offers a diverse range of content, including movies and series in English, anime, and Arabic. Users can easily search and filter for specific shows, ensuring they find exactly what they want to watch. Additionally, CareFlix keeps users informed about upcoming releases with its "coming soon" section. For added safety, a separate parental control app allows parents to manage usage time and duration, block the app on specific days, and restrict access to particular categories or shows by title.
-</p>
-<h4 align="left">Technologies</h4>
-<p>
-  Flutter, Firebase and rive.
-</p>
-<h4 align="left">Demo Link</h4>
-<a href="https://youtu.be/fRRHaTZKBzQ?si=TqSUWG--zZu5YnPz" target="blank">https://youtu.be/fRRHaTZKBzQ?si=TqSUWG--zZu5YnPz</a>
-<h4 align="left">Source Code</h4>
-1.<a href="https://github.com/Adel967/careflix" target="blank">Careflix App</a>
-<br>
-2.<a href="https://github.com/Adel967/careflix_parental_control" target="blank">Careflix Parental Control App</a>
-
-
-
-<h3 align="left">4. HBA Hotel Recervation System</h3>
-<img  width="400" src="https://github.com/Adel967/Adel967/blob/main/hba.png"/>
-<h4 align="left">Description</h4>
-<p>
-  HBA is a comprehensive hotel reservation app designed to simplify the booking process for travelers. Users can view top hotels, explore rooms, and see recommended rooms based on sales. The app includes powerful search and filter capabilities, allowing users to find specific hotels or rooms by country, room type, and price range. Booking a room is seamless, with online payment available through PayPal. Additionally, there is a separate super admin app where new hotels and hotel managers can be created, enabling super admins to entrust the management of a hotel to a specific manager.
-</p>
-<h4 align="left">Demo Link</h4>
-<a href="https://youtu.be/-wSWJrXEFsM?si=vcQ1m3lHeVh5xx_V" target="blank">https://youtu.be/-wSWJrXEFsM?si=vcQ1m3lHeVh5xx_V</a>
-<h4 align="left">Source Code</h4>
-1.<a href="https://github.com/Adel967/HBA" target="blank">HBA App</a>
-<br>
-2.<a href="https://github.com/Adel967/hba_management" target="blank">HBA management App</a>
-
-<h3 align="left">5. Smart Anime App</h3>
-<img  width="400" src="https://github.com/Adel967/Adel967/blob/main/smart%20anime%20app.png"/>
-<h4 align="left">Description</h4>
-<p>
-  Currently, there is a great spread of anime in the world. Therefore, we came up with the idea of building a smart application to watch anime that aims to facilitate the user's access to the content which he prefers by building a recommendation system that studies the user's interests and suggests the most appropriate content for him. We also aim to build an advanced parental control system to determine the content, time and periods of the child's use of this application. This system sends weekly reports to parents about the child's activities on the application.
-</p>
-<h4 align="left">Demo Link</h4>
-<a href="https://youtu.be/Mu7Cip5JI48" target="blank">https://youtu.be/Mu7Cip5JI48</a>
-<h4 align="left">Source Code</h4>
-<a href="https://github.com/Adel967/Smart-Anime-App" target="blank">Smart Anime App</a>
-<br>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/adil-kutait-a26a58241" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adil-kutait-a26a58241" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/17176928" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="17176928" height="30" width="40" /></a>
-<a href="https://kaggle.com/adelkutait" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="adelkutait" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@hotreload_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@hotreload_" height="30" width="40" /></a>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**Mobile:** Flutter, Dart, BLoC/Cubit, Freezed, Clean Architecture, MVVM, MVC, Firebase (FCM), localization (Arabic/English, RTL)  
+**Backend and tools:** REST APIs, JSON, MySQL, Postman, Git, Azure, Google Cloud
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=adel967&show_icons=true&locale=en&layout=compact" alt="adel967" /></p>
+## Featured apps (live in the stores)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=adel967&show_icons=true&locale=en" alt="adel967" /></p>
+| App | My role | What it is | Links |
+|---|---|---|---|
+| **IZIF** | Lead Developer | Arabic-language music learning app with video lessons for oud, guitar, piano, and more. I led the upgrade of the existing app: a new UI design and new features. | [App Store](https://apps.apple.com/eg/app/izif-learn-music-online/id1303823866) · [Website](https://izif.com/) |
+| **BlueBuySale** | Mobile App Lead | Large multi-vendor e-commerce app for selling products and services. Search, advanced filters, banner and ad sliders, Arabic/English localization. | [Google Play](https://play.google.com/store/apps/details?id=com.bluebuysale.app) · [Website](https://bluebuysale.com/en) |
+| **Velvet** | Lead Developer | Single-vendor clothing store app. Orders, cart with bundle pricing, checkout, and push notifications. | [Google Play](https://play.google.com/store/apps/details?id=com.velvet.app.velvet) · [Website](https://velvet-leaf.com/en/woman) |
+| **Tsafi** | Lead Developer | App for buying products that are not available in the regular market, with store pages and time-limited offers. Clean Architecture and BLoC/Cubit. | [Google Play](https://play.google.com/store/apps/details?id=com.tsafisy.tsafi) · [Website](https://www.tsafi-sy.com/ar) |
+| **Quick Fix** | Lead Developer | Contractor app connecting clients with skilled professionals, built for a Canadian company. | [App Store](https://apps.apple.com/eg/app/quick-fix-app/id6743961616) |
+| **Yolo Clinic** | Flutter Developer | Healthcare app for appointments, medical records, billing, and consultations. Flutter, Clean Architecture, Azure. | [Google Play](https://play.google.com/store/apps/details?id=com.lila.lila) · [App Store](https://apps.apple.com/us/app/yolo-clinic-app/id6443390787?platform=iphone) · [Website](https://yolo.clinic/) |
+| **Gouri** | Flutter Developer | B2B e-commerce app for retailers and wholesalers to order products in bulk packages. | [Google Play](https://play.google.com/store/apps/details?id=com.gouri.app) |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=adel967&" alt="adel967" /></p>
+## Personal projects (with source code)
+
+| Project | What it is | Links |
+|---|---|---|
+| **Augmented Reality App** | Flutter app that overlays digital content on the real world for interactive, immersive experiences. Flutter, AR, Firebase. | [Demo](https://youtu.be/sPBu-N6bN_8) |
+| **HBA Hotel Reservation System** | Hotel booking app with search and filters by country, room type, and price, PayPal payment, and a separate super-admin app for managing hotels and managers. | [Demo](https://youtu.be/-wSWJrXEFsM) · [App](https://github.com/Adel967/HBA) · [Admin app](https://github.com/Adel967/hba_management) |
+| **Smart Anime App** | Anime streaming app with a recommendation system and parental controls (content, usage time, and weekly reports for parents). | [Demo](https://youtu.be/Mu7Cip5JI48) · [Source](https://github.com/Adel967/Smart-Anime-App) |
+
+## Experience
+
+- **Mid-Level Flutter Developer**, E-Solutions Group (Mar 2025 – Present)
+- **Mid-Level Flutter Developer**, Quick Fix, Ontario, Canada (Oct 2024 – Jun 2025)
+- **Flutter Developer**, Talakie (Feb 2024 – Sep 2024)
+- **Flutter Developer**, Yolo Clinic, Dubai (Sep 2023 – Feb 2024)
+- **Flutter Developer**, Freelance (May 2021 – Present)
+- **Programming Instructor**, Jeel Arabia Academy (Jun 2025 – Present)
+- **Founder**, AlphaCode (Jun 2025 – Present)
+
+## GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Adel967&show_icons=true&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adel967&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
