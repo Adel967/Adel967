@@ -64,6 +64,26 @@ Clean Architecture · BLoC/Cubit · REST APIs · Arabic/English localization
 | **HBA Hotel Reservation System** | Hotel booking app with search and filters by country, room type, and price, PayPal payment, and a separate super-admin app for managing hotels and managers. | [Demo](https://youtu.be/-wSWJrXEFsM) · [App](https://github.com/Adel967/HBA) · [Admin app](https://github.com/Adel967/hba_management) |
 | **Smart Anime App** | Anime streaming app with a recommendation system and parental controls (content, usage time, and weekly reports for parents). | [Demo](https://youtu.be/Mu7Cip5JI48) · [Source](https://github.com/Adel967/Smart-Anime-App) |
 
+### Screenshots
+
+<p>
+  <b>Yolo Clinic</b><br>
+  <img width="300" src="yolo_clinic.jpg" alt="Yolo Clinic screenshot"/>
+  <img width="300" src="yolo1.png" alt="Yolo Clinic screenshot"/>
+</p>
+<p>
+  <b>Augmented Reality App</b><br>
+  <img width="300" src="ar_app.png" alt="Augmented Reality App screenshot"/>
+</p>
+<p>
+  <b>HBA Hotel Reservation System</b><br>
+  <img width="300" src="hba.png" alt="HBA Hotel Reservation System screenshot"/>
+</p>
+<p>
+  <b>Smart Anime App</b><br>
+  <img width="300" src="smart%20anime%20app.png" alt="Smart Anime App screenshot"/>
+</p>
+
 ## Experience
 
 - **Mid-Level Flutter Developer**, E-Solutions Group (Mar 2025 – Present)
